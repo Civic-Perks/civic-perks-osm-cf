@@ -4,8 +4,9 @@ The named places and the cities of **Central African Republic** (CF), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 2,121 places in 1 part(s) of this repository
-- 4,693 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 5,773 places in 1 part(s) of this repository
+- 4,694 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 125 transport stops and 0 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **20 cities**, **165 towns** and 4,508 smaller settlements, 4,693 rows in all:
+The cities and towns this repository names — **20 cities**, **166 towns** and 4,508 smaller settlements, 4,694 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -193,6 +194,7 @@ The cities and towns this repository names — **20 cities**, **165 towns** and 
 | vilage minier | town | 4.7253 | 17.5195 |
 | Wampo | town | 4.2488 | 16.6989 |
 | Wapo (Basse-Batouri) | town | 4.2206 | 15.7407 |
+| Willy | town | 6.1304 | 17.2502 |
 | Yaloke | town | 5.3165 | 17.1019 |
 | Yawa (Boganda) | town | 4.3481 | 17.0945 |
 | Yenga | town | 5.9095 | 15.4538 |

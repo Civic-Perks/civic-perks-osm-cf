@@ -4,36 +4,49 @@
   "iso": "CF",
   "name": "Central African Republic"
  },
- "at": "2026-12-05T09:32:28Z",
+ "at": "2026-12-23T10:18:43Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 2121,
+ "count": 5773,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 2121,
-   "bytes": 170579
+   "count": 5773,
+   "bytes": 396070,
+   "south": 1.6601,
+   "north": 11.0265
   }
  ],
- "bytes": 170579,
+ "bytes": 396070,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
-  "count": 4693,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 4694,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 4693,
-    "bytes": 301274
+    "count": 4694,
+    "bytes": 301326,
+    "south": 2.2172,
+    "north": 10.9577
    }
   ],
-  "bytes": 301274,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 301326
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T10:18:43Z",
+  "count": 125,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-cf",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 1221
+ "cells": 2463
 }
